@@ -1,0 +1,44 @@
+# data.yaml.example
+# -----------------
+# Copy this to data/data.yaml and edit the paths to match YOUR dataset.
+# This file tells Ultralytics YOLO where the images are and what the
+# classes mean.
+#
+# The class names below match the dataset used to train the shipped
+# models/best.pt (12 clothing categories from Roboflow).
+# If you retrain on a different dataset, update both `nc` and `names`.
+#
+# Folder layout expected (YOLO format):
+#
+#   data/
+#     images/
+#       train/   <- training images
+#       val/     <- validation images
+#     labels/
+#       train/   <- one .txt per image, YOLO bbox format
+#       val/
+#
+# Each label .txt line: <class_id> <x_center> <y_center> <width> <height>
+# All values normalized 0–1, relative to image dimensions.
+
+# Paths can be relative to this file or absolute.
+train: images/train
+val:   images/val
+
+# Number of classes — must match the length of `names`.
+nc: 12
+
+# Class names. Order MUST match the class IDs used in your label files.
+names:
+  0: Tshirt
+  1: jacket
+  2: long-dress
+  3: long-skirt
+  4: midi-dress
+  5: midi-skirt
+  6: pants
+  7: shirt
+  8: short
+  9: short-dress
+  10: short-skirt
+  11: sweater
